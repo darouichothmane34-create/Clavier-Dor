@@ -1,0 +1,101 @@
+category,prompt,choice_a,choice_b,choice_c,choice_d,correct_answer,is_boss
+algorithmes,Quelle est la complexité moyenne d une recherche séquentielle dans une liste non triée,O(1),O(log n),O(n),O(n log n),C,0
+algorithmes,Quelle structure respecte le principe Dernier Entré Premier Sorti,File,Pile,Tableau,Graphe,B,0
+algorithmes,Quelle boucle Python répète tant que la condition est vraie,for,loop,while,repeat,C,0
+algorithmes,Quel tri sépare la liste en deux puis fusionne,Tri à bulles,Tri fusion,Tri insertion,Tri sélection,B,0
+algorithmes,Comment s appelle une fonction qui s appelle elle même,Fonction miroir,Fonction récursive,Fonction directe,Fonction lente,B,0
+algorithmes,Quelle structure permet de relier des nœuds en arêtes,Tableau,Liste chainée,Graphe,Fichier,C,0
+algorithmes,Quel mot clé Python termine un bloc conditionnel,end,close,pass,break,C,0
+algorithmes,Quel est le pivot dans le tri rapide,Le premier élément,Un élément choisi,Le dernier élément,Aucun,B,0
+algorithmes,Quelle structure donne un accès direct par clé,Tableau,Dictionnaire,Pile,File,B,0
+algorithmes,Quel algorithme trouve le plus court chemin dans un graphe pondéré,Tri fusion,Dijkstra,Recherche binaire,Pigeonhole,B,0
+algorithmes,Combien de cas a une condition if else,Un,Deux,Trois,Quatre,B,0
+algorithmes,Quel est le but d une boucle for,Répéter un bloc,Arrêter le programme,Créer une fonction,Gérer les erreurs,A,0
+algorithmes,Comment s appelle une liste ordonnée sans doublons,Ensemble,Pile,File,Graphe,A,0
+algorithmes,Que fait return dans une fonction,Affiche un texte,Arrête la fonction et renvoie une valeur,Relance la boucle,Supprime une variable,B,0
+algorithmes,Quel tri compare chaque élément voisin et échange si besoin,Tri fusion,Tri à bulles,Tri rapide,Tri tas,B,0
+algorithmes,Quelle recherche divise toujours l intervalle par deux,Recherche séquentielle,Recherche binaire,Recherche exhaustive,Recherche linéaire,B,0
+algorithmes,Comment tester l égalité de deux valeurs en Python,=,==,===,<=,B,0
+algorithmes,Que renvoie len d une liste,Le dernier élément,La taille de la liste,La somme des valeurs,La moyenne,B,0
+algorithmes,Quel type de boucle s utilise avec une liste en Python,while,until,for,repeat,C,0
+algorithmes,Question boss Algorithmes Quel algorithme garantit le minimum d opérations pour trier comparativement,Tri à bulles,Tri fusion,Tri insertion,Tri binaire,B,1
+metiers_de_l_informatique,Quel métier écrit du code pour créer des applications,Designer,Développeur,Testeur,Administrateur,B,0
+metiers_de_l_informatique,Qui vérifie la qualité du logiciel avant la sortie,Chef de projet,Testeur QA,Designer,Data scientist,B,0
+metiers_de_l_informatique,Qui gère les serveurs et leur configuration,Administrateur systèmes,Illustrateur,Auteur,Comptable,A,0
+metiers_de_l_informatique,Quel rôle traduit les besoins en tâches techniques,Architecte réseau,Chef de projet,Responsable sécurité,Styliste,B,0
+metiers_de_l_informatique,Qui protège les données et surveille les attaques,Analyste cybersécurité,Community manager,Photographe,Médecin,A,0
+metiers_de_l_informatique,Quel métier crée l identité visuelle d une interface,Analyste,UX UI designer,DBA,Technicien support,B,0
+metiers_de_l_informatique,Qui s occupe de la base de données,Chef de produit,DBA,Designer,Commercial,B,0
+metiers_de_l_informatique,Quel rôle anime une équipe agile,Scrum master,DJ,Réalisateur,Coach sportif,A,0
+metiers_de_l_informatique,Qui écrit la documentation technique,Développeur,Rédacteur technique,Géologue,Comptable,B,0
+metiers_de_l_informatique,Quel profil transforme des données en informations,Data analyst,Danseur,Sommelier,Médecin,A,0
+metiers_de_l_informatique,Quel métier conçoit les réseaux,Architecte réseau,Artiste,Acteur,Pilote,B,0
+metiers_de_l_informatique,Qui répond aux utilisateurs pour les dépanner,Technicien support,Cuisinier,Coach sportif,Marin,A,0
+metiers_de_l_informatique,Quel rôle choisit la stratégie produit,Chef de produit,Jardinier,Chauffeur,Sportif,A,0
+metiers_de_l_informatique,Qui conçoit les tests automatiques,Testeur QA,Responsable RH,Pilote,Musicien,A,0
+metiers_de_l_informatique,Quel métier encadre la sécurité des réseaux,RSSI,Guitariste,Coach,Caissier,A,0
+metiers_de_l_informatique,Qui gère les versions du code et les livraisons,Release manager,Peintre,Couturier,Facteur,A,0
+metiers_de_l_informatique,Quel profil suit les métriques d usage,Analyste produit,Boxeur,Menuisier,Mécano,A,0
+metiers_de_l_informatique,Quel rôle teste les performances,Ingénieur performance,Plombier,Boulanger,Coureur,A,0
+metiers_de_l_informatique,Qui crée des maquettes interactives,UX UI designer,Chef cuisinier,Vendeur,Comptable,A,0
+metiers_de_l_informatique,Question boss Métiers Qui valide qu une version est prête pour les utilisateurs finaux,Développeur junior,Responsable QA,Étudiant,Livre,B,1
+logique,Quel nombre vient après 2 4 6 8,9,10,11,12,B,0
+logique,Complétez la suite A C E G ,H,I,J,K,A,0
+logique,Si tous les chats miaulent et que Léo est un chat que fait Léo,Il aboie,Il griffe,Il miaule,Il vole,C,0
+logique,Quelle forme a trois côtés,Carré,Triangle,Rectangle,Cercle,B,0
+logique,Dans 1 1 2 3 5 8 quel est le prochain nombre,9,10,11,13,D,0
+logique,Si aujourd hui est mercredi quel jour dans deux jours,Vendredi,Samedi,Dimanche,Lundi,A,0
+logique,Quelle valeur manque 3 6 9 12 ,13,14,15,16,C,0
+logique,Quel mot complète soleil jour nuit ,Lune,Pluie,Vent,Terre,A,0
+logique,Si 5 x 0 = 0 combien fait 7 x 0 ,0,7,1,5,A,0
+logique,Quelle heure après 23h00,23h15,23h30,00h00,22h45,C,0
+logique,Si un carré a 4 côtés combien en ont deux,1,2,3,4,B,0
+logique,Quelle lettre vient après D dans l alphabet,E,F,G,H,A,0
+logique,Si une classe a 20 élèves et qu on en ajoute 5 combien maintenant,22,23,24,25,D,0
+logique,Quel est le contraire de toujours,Souvent,Rarement,Jamais,Parfois,C,0
+logique,Complétez 10 20 30 ,31,35,40,50,C,0
+logique,Si A est plus grand que B et B plus grand que C qui est le plus petit,A,B,C,Impossible,C,0
+logique,Quelle forme roule facilement,Triangle,Carré,Cercle,Losange,C,0
+logique,Combien font 3 + 2 x 2 selon les priorités,10,7,6,8,B,0
+logique,Si une porte est ouverte que doit elle être pour être fermée,Grande,Petite,Close,Invisible,C,0
+logique,Question boss Logique Trouvez la suite 1 4 9 16 ,20,24,25,30,C,1
+culture_generale,Qui a écrit Le Petit Prince,Victor Hugo,Antoine de Saint Exupéry,Molière,Balzac,B,0
+culture_generale,Quelle est la capitale de la France,Madrid,Berlin,Paris,Rome,C,0
+culture_generale,Combien de continents compte t on souvent,4,5,6,7,D,0
+culture_generale,Quel instrument a des touches noires et blanches,Guitare,Piano,Violon,Flûte,B,0
+culture_generale,Qui est le dieu du tonnerre dans la mythologie nordique,Zeus,Odin,Thor,Loki,C,0
+culture_generale,Quel sport utilise un ballon rond sur un terrain,Tennis,Football,Basket,Rugby,B,0
+culture_generale,Quelle couleur obtient on en mélangeant bleu et jaune,Rouge,Vert,Orange,Violet,B,0
+culture_generale,Quel océan borde la côte ouest de la France,Pacifique,Atlantique,Indien,Arctique,B,0
+culture_generale,Quel film contient la phrase Que la Force soit avec toi,Matrix,Star Wars,Titanic,Avatar,B,0
+culture_generale,Quelle planète est la plus proche du Soleil,Mars,Terre,Mercure,Jupiter,C,0
+culture_generale,Comment s appelle l artiste qui peint Les Nymphéas,Van Gogh,Monet,Picasso,Dali,B,0
+culture_generale,Quel pays a pour monnaie le yen,Chine,Japon,Corée,Thaïlande,B,0
+culture_generale,Combien de lettres dans l alphabet français,24,25,26,27,C,0
+culture_generale,Quel animal est le roi de la savane,Tigre,Lion,Girafe,Zèbre,B,0
+culture_generale,Quel jeu utilise des pièces blanches et noires sur un damier,Dames,Échecs,Go,Monopoly,B,0
+culture_generale,Qui chante Thriller,Elvis Presley,Michael Jackson,Prince,Freddie Mercury,B,0
+culture_generale,Quel est le pays du spaghetti,Espagne,Italie,Grèce,Suède,B,0
+culture_generale,Combien de minutes dans une heure,30,45,60,90,C,0
+culture_generale,Quel fleuve traverse Paris,Rhin,Rhône,Seine,Loire,C,0
+culture_generale,Question boss Culture Comment s appelle la tour célèbre de Paris,Tour de Pise,Tour Eiffel,Tour de Londres,Tour CN,B,1
+anglais,Que veut dire Hello,Bonjour,Merci,Au revoir,S il vous plaît,A,0
+anglais,Comment dit on Merci en anglais,Hello,Thanks,Bye,Please,B,0
+anglais,Traduisez Cat,Chien,Chat,Cheval,Oiseau,B,0
+anglais,Comment dire Au revoir,Thanks,Goodbye,Please,Sorry,B,0
+anglais,Quel article indéfini pour une voyelle,a,an,the,some,B,0
+anglais,Traduisez Red,Rouge,Vert,Bleu,Jaune,A,0
+anglais,Quel est le pluriel de child,childs,children,childes,childs,B,0
+anglais,Comment demander Comment ça va ,Who are you,How are you,Where are you,What time,B,0
+anglais,Traduisez Book,Cahier,Livre,Stylo,Table,B,0
+anglais,Quel mot pour s excuser,Thanks,Sorry,Please,Welcome,B,0
+anglais,Traduisez Dog,Chat,Cheval,Chien,Lapin,C,0
+anglais,Comment dire Je ne sais pas ,I know,I don t know,I m sorry,I need,B,0
+anglais,Quel pronom sujet pour elle,He,She,It,They,B,0
+anglais,Traduisez Bleu,Blue,Green,Yellow,Black,A,0
+anglais,Comment écrire le verbe être au présent pour I ,I is,I are,I am,I be,C,0
+anglais,Traduisez Merci beaucoup ,Thank you,Thank you very much,Good morning,See you,B,0
+anglais,Quel mot complète How ____ you ,is,be,are,do,C,0
+anglais,Que veut dire breakfast,Déjeuner,Petit déjeuner,Dîner,Dessert,B,0
+anglais,Traduisez School,Maison,École,Voiture,Plage,B,0
+anglais,Question boss Anglais Comment dit on Puis je sauvegarder ma partie ,Can I save my game ,Do you play games ,Where is the save ,Save my level ,A,1
